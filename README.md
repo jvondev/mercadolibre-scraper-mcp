@@ -1,6 +1,6 @@
 # mercadolibre-scraper-mcp
 
-MCP server for extracting MercadoLibre product listings, discounts, and seller metadata across 7 LATAM markets via Apify.
+MCP server for MercadoLibre listings, discounts, and seller data across 7 LATAM markets via Apify.
 
 - Actor page & pricing: [jvon/mercadolibre-scraper](https://apify.com/jvon/mercadolibre-scraper)
 - Transport: Apify Standby HTTP with async run fallback
